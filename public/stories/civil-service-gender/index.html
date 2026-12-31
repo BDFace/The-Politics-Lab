@@ -1,0 +1,341 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>The civil service pay gap has almost halved. Pay rates had little to do with it · The Coffeehouse Lab</title>
+<meta name="description" content="In 2019 the typical woman in the civil service earned 11.1% less than the typical man. By 2026 the gap was 5.7%. Inside each grade it had been small all along. What changed was who climbed.">
+<meta property="og:site_name" content="The Coffeehouse Lab">
+<meta property="og:title" content="The civil service pay gap has almost halved. Pay rates had little to do with it">
+<meta property="og:description" content="The gap fell from 11.1% to 5.7% in seven years, while inside each grade it never rose above 5.4%. The change came from who was promoted.">
+<meta property="og:type" content="article">
+<meta property="og:image" content="/stories/civil-service-gender/img/westminster-900.jpg">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;0,8..60,800;1,8..60,400&family=Source+Sans+3:wght@400;600;700&display=swap">
+<style>
+
+/* Layout: one 680px reading column; each moving chart pins (sticky) while its tall section scrolls past, and a state caption under it says what the reader sees now. */
+:root{
+  --paper:#FFFFFF; --ink:#1F1F1F; --sub:#6B6B6B; --grid:#E6E6E6; --ctx:#BDBDBD; --ctx-soft:#E2DDE1;
+  --plum:#6B2D5C; --plum-soft:#C9A9C0; --tint:#F5F3F5; --amber:#D18A00;
+  --serif:"Source Serif 4",Georgia,"Times New Roman",serif;
+  --sans:"Source Sans 3","Helvetica Neue",Arial,sans-serif;
+}
+body{background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:17px;line-height:1.55;
+  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.col{max-width:680px;margin:0 auto}
+header.col{padding-block:40px 8px}
+.kicker{font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--plum);font-weight:600}
+h1{font-family:var(--serif);font-weight:700;font-size:34px;line-height:1.15;margin:.3em 0 .4em;text-wrap:balance}
+.lede{color:var(--sub);margin:0 0 8px}
+section.chart{padding-block:28px;border-top:1px solid var(--grid)}
+.why{font-size:15px;color:var(--sub);margin:0 0 14px}
+.why b{color:var(--ink);font-weight:600}
+h2{font-family:var(--serif);font-weight:700;font-size:22px;line-height:1.25;margin:0 0 4px;text-wrap:balance}
+.subt{font-size:15px;color:var(--sub);margin:0 0 10px}
+svg{display:block;width:100%;height:auto;overflow:visible}
+svg text{font-family:var(--sans);fill:var(--ink)}
+.ax{font-size:12px;fill:var(--sub)}
+.lab{font-size:13px}
+.lab-s{font-size:13px;fill:var(--sub)}
+.key{font-size:13px;font-weight:600}
+.halo{paint-order:stroke;stroke:var(--paper);stroke-width:4px;stroke-linejoin:round}
+.foot{font-size:11px;color:var(--sub);margin:8px 0 0;line-height:1.45}
+.cap{font-size:15px;min-height:3.2em;margin:6px 0 0;padding:8px 12px;background:var(--tint);border-left:3px solid var(--plum)}
+.scrolly{height:340vh;position:relative}
+.scrolly .pin{position:sticky;top:12px;padding-top:6px;background:var(--paper)}
+.ask{margin:14px 0 0;font-size:14px;color:var(--sub)}
+.ask b{color:var(--ink)}
+.flag{font-size:12px;color:var(--plum);font-weight:600}
+@media (max-width:520px){h1{font-size:28px}.scrolly{height:300vh}}
+@media (prefers-reduced-motion:reduce){.scrolly{height:auto}.scrolly .pin{position:static}}
+
+html{overflow-x:clip}
+article.col p,article.col li{font-size:18px}
+article.col h2{font-size:26px;margin:44px 0 10px}
+figure.chart{margin:28px 0;padding:0}
+figure.chart h2{font-size:22px;margin:0 0 4px}
+.status{font-size:14px!important;background:var(--tint);border-left:3px solid var(--plum);padding:10px 14px;margin-top:36px}
+.terms{font-size:15px;color:var(--sub);background:var(--tint);padding:12px 16px;margin:22px 0}
+.terms b{color:var(--ink)}
+.number{display:flex;gap:16px;align-items:baseline;border-top:2px solid var(--plum);border-bottom:1px solid var(--grid);padding:14px 0;margin:22px 0}
+.number .big{font-family:var(--serif);font-weight:700;font-size:44px;color:var(--plum);white-space:nowrap}
+.number span:last-child{font-size:17px}
+.photo-slot{border:1px dashed var(--ctx);color:var(--sub);font-size:14px;padding:40px 16px;text-align:center;margin:20px 0}
+.slot{color:var(--sub);font-style:italic}
+.credits{font-size:13px!important;color:var(--sub);border-top:1px solid var(--grid);padding-top:14px;margin:40px 0 60px}
+@media (max-width:520px){article.col h2{font-size:23px}.number .big{font-size:34px}}
+
+:root{--night:#0B0B0B;--white:#FFFFFF;--s2:8px;--s3:12px;--s4:16px;--s5:24px;--s6:32px;--s7:48px;--gutter:clamp(16px,4vw,48px);--ease:cubic-bezier(.2,.7,.2,1)}
+.photo-scene{position:relative;background:var(--night);color:var(--white);width:100vw;margin-left:calc(50% - 50vw);margin-block:48px}
+.photo-scene.story-head{margin-top:0}
+.photo-scene .bg{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden}
+.photo-scene .bg img{width:100%;height:100%;object-fit:cover;display:block;transform-origin:50% 60%;will-change:transform}
+.photo-scene .bg::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(0,0,0,.5) 0%,rgba(0,0,0,.2) 50%,rgba(0,0,0,0) 75%),linear-gradient(180deg,rgba(0,0,0,.15) 0%,rgba(0,0,0,0) 30%,rgba(0,0,0,.65) 100%)}
+.photo-scene .bg + .beat{margin-top:-100vh;margin-top:-100svh}
+.photo-scene .beat{position:relative;z-index:1;min-height:100vh;min-height:100svh;display:flex;align-items:flex-end;padding-top:var(--s7);padding-bottom:clamp(48px,10vh,96px);padding-left:max(var(--gutter),env(safe-area-inset-left,0px));padding-right:max(var(--gutter),env(safe-area-inset-right,0px));box-sizing:border-box}
+.photo-scene .beat.short{min-height:70vh;min-height:70svh}
+.photo-scene .credit{position:absolute;right:16px;bottom:12px;z-index:2;margin:0;font-family:var(--sans);font-size:11px;line-height:1.4;color:rgba(255,255,255,.85);max-width:calc(100% - 32px);text-align:right}
+.photo-scene .card-text{display:flex;color:var(--white);max-width:40ch;font-family:var(--serif);font-size:clamp(21px,2.1vw,27px);line-height:1.45;text-shadow:0 1px 14px rgba(0,0,0,.7)}
+.photo-scene .card-text::before{content:"";flex:0 0 4px;background:var(--plum)}
+.photo-scene .card-text > div{padding:4px 0 4px var(--s5);min-width:0}
+.photo-scene .card-text p{margin:0}
+.photo-scene .card-text p + p{margin-top:1em}
+.photo-scene .big{font-family:var(--serif);font-size:clamp(40px,6.4vw,92px);font-weight:700;line-height:1;letter-spacing:-.02em;max-width:14ch;text-wrap:balance;margin:16px 0 0;text-shadow:0 2px 24px rgba(0,0,0,.45);color:var(--white)}
+.lbl{font-family:var(--sans);font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase}
+.photo-scene .lbl{color:var(--white)}
+.photo-scene .lbl.tag{display:inline-block;box-shadow:inset 0 -2px 0 var(--white);padding-bottom:3px}
+.story-head .kick{display:flex;gap:var(--s3);align-items:baseline;margin-bottom:var(--s4);flex-wrap:wrap;color:rgba(255,255,255,.88)}
+.story-head .kick .tag{color:var(--white);background:var(--plum);padding:3px 8px;box-shadow:none}
+.story-head h1{margin:0;font-family:var(--serif);font-size:clamp(40px,6.2vw,96px);line-height:.98;font-weight:800;letter-spacing:-.025em;text-wrap:balance;max-width:16ch;text-shadow:0 2px 30px rgba(0,0,0,.45);color:var(--white)}
+.story-head .standfirst{font-family:var(--serif);font-size:clamp(19px,2vw,24px);line-height:1.45;max-width:44ch;margin:var(--s5) 0 0;text-shadow:0 1px 12px rgba(0,0,0,.5)}
+.story-head .cue{margin-top:var(--s6);display:inline-flex;align-items:center;gap:var(--s2);color:rgba(255,255,255,.88)}
+.story-head .cue::after{content:"";width:1px;height:28px;background:currentColor;animation:cue 2.4s var(--ease) infinite;transform-origin:top}
+body{margin:0}
+.story-head h1{font-size:clamp(36px,5.2vw,72px)}
+.story-head .bg::after{background:linear-gradient(90deg,rgba(0,0,0,.62) 0%,rgba(0,0,0,.35) 45%,rgba(0,0,0,0) 75%),linear-gradient(180deg,rgba(0,0,0,.1) 0%,rgba(0,0,0,0) 30%,rgba(0,0,0,.6) 100%)}
+@media (max-width:700px){.story-head .bg::after{background:linear-gradient(180deg,rgba(0,0,0,.15) 0%,rgba(0,0,0,.35) 35%,rgba(0,0,0,.75) 100%)}}
+@keyframes cue{0%{transform:scaleY(0)}50%{transform:scaleY(1)}100%{transform:scaleY(1);opacity:0}}
+@media (max-width:520px){.photo-scene .card-text{font-size:18px}.photo-scene .card-text > div{padding:2px 0 2px var(--s4)}}
+@media (prefers-reduced-motion:reduce){.story-head .cue::after{animation:none}}
+
+
+.story-head.noimg .bg{background:linear-gradient(135deg,#3A1532 0%,#6B2D5C 60%,#8E4A7C 100%)}
+.ph-note{position:absolute;left:50%;top:22px;transform:translateX(-50%);z-index:2;font-size:12px;color:rgba(255,255,255,.8);border:1px dashed rgba(255,255,255,.5);padding:4px 10px;white-space:nowrap}
+.ladder-cap{font-size:16px;min-height:4.6em;margin:10px 0 0;padding:10px 14px;background:var(--tint);border-left:3px solid var(--plum);transition:opacity .3s}
+.yr{font-family:var(--serif);font-weight:700;font-size:44px;fill:var(--plum)}
+.gapn{font-family:var(--serif);font-weight:700;font-size:20px}
+figure.chart img{width:100%;height:auto;display:block}
+.pull{font-family:var(--serif);font-size:24px;line-height:1.35;border-left:4px solid var(--plum);padding:4px 0 4px 18px;margin:30px 0}
+
+
+/* Site chrome, as on the other story pages */
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+a { color: inherit; }
+:focus-visible { outline: 2px solid var(--plum); outline-offset: 2px; }
+.skip { position: absolute; left: 16px; top: -60px; z-index: 50; background: var(--ink); color: #fff; padding: 8px 12px; font-family: var(--sans); font-weight: 700; }
+.skip:focus { top: 16px; }
+body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px); z-index: 31; background: var(--paper); }
+.bar { position: sticky; top: env(safe-area-inset-top, 0px); z-index: 30; background: var(--paper); border-bottom: 1px solid var(--grid); font-family: var(--sans); width: 100vw; margin-left: calc(50% - 50vw); }
+.bar .row { display: flex; justify-content: space-between; align-items: center; padding-block: 9px 8px; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+.mark { display: flex; text-decoration: none; }
+.mark img { display: block; height: 22px; width: auto; }
+.bar .fill { height: 2px; width: 0; background: var(--plum); }
+.photo-scene .beat { padding-top: calc(54px + var(--s7)); }
+.scrolly .pin { top: 66px; }
+article.col p, article.col li { font-family: var(--serif); font-size: 19px; line-height: 1.65; }
+article.col .terms, article.col .terms p, article.col .foot { font-family: var(--sans); }
+article.col p.terms { font-size: 16px; line-height: 1.5; }
+article.col .ladder-cap { font-family: var(--sans); font-size: 16px; }
+.back { border-top: 1px solid var(--grid); padding-top: var(--s5); display: grid; gap: var(--s5); font-family: var(--sans); margin: 40px 0 60px; }
+.back h3 { margin: 0 0 6px; font-size: 12px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: var(--ink); }
+article.col .back p, article.col .back li { margin: 0; font-family: var(--sans); font-size: 15px; line-height: 1.55; }
+.back ul { margin: 0; padding-left: 1.1em; display: grid; gap: 6px; }
+.card { display: flex; gap: 12px; text-decoration: none; }
+.card i { flex: 0 0 3px; background: var(--ctx); }
+.card span { display: grid; gap: 4px; }
+.card small { font-size: 13px; color: var(--sub); }
+.card strong { font-family: var(--serif); font-weight: 600; font-size: 20px; line-height: 1.25; color: var(--ink); }
+.card:hover strong { color: var(--plum); }
+.sitefoot { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px; border-top: 1px solid var(--grid); font-family: var(--sans); font-size: 13px; color: var(--sub); padding-block: 16px 40px; width: 100vw; margin-left: calc(50% - 50vw); padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+.footnav a { text-decoration: none; } .footnav a:hover { color: var(--plum); }
+/* Office scene: people sit in the lower half of the photo, so the text goes in the empty upper half (no text over people) */
+.photo-scene.top .beat { align-items: flex-start; padding-top: calc(54px + clamp(24px, 6vh, 64px)); }
+.photo-scene.top .bg::after { background: linear-gradient(180deg, rgba(0,0,0,.62) 0%, rgba(0,0,0,.25) 45%, rgba(0,0,0,0) 70%); }
+@media (max-width: 520px) { article.col p, article.col li { font-size: 18px; } }
+
+</style>
+</head>
+<body>
+<a class="skip" href="#start">Skip to the story</a>
+<div class="bar" role="navigation" aria-label="Story progress">
+  <div class="row"><a class="mark" href="/"><img src="/images/brand/coffeehouse-lab-logo-plain-light.svg" alt="The Coffeehouse Lab front page"></a></div>
+  <div class="track" aria-hidden="true"><div class="fill"></div></div>
+</div>
+<main id="top">
+<section class="photo-scene story-head">
+  <div class="bg"><img src="img/westminster-2000.jpg" srcset="img/westminster-900.jpg 900w, img/westminster-2000.jpg 2000w" sizes="100vw" alt="Elizabeth Tower and the Houses of Parliament under a heavy sky, with a red bus bound for Whitehall" style="object-position:50% 62%"><p class="credit">Westminster, 2026. Photo: Alex Lion on Unsplash</p></div>
+  <div class="beat"><div>
+    <div class="kick lbl"><span class="tag">Story 03</span><span>&nbsp;The civil service · 9 min read</span></div>
+    <h1>The civil service pay gap has almost halved. Pay rates had little to do with it</h1>
+    <p class="standfirst">In 2019 the typical woman in the civil service earned 11.1% less than the typical man. By 2026 the gap was 5.7%. Inside each grade it had been small all along. What changed was who climbed.</p>
+    <span class="cue lbl" aria-hidden="true">Scroll</span>
+  </div></div>
+  <div class="beat"><div class="card-text"><div><p>When Hilary Anderson got married in 1970, she was offered £50 to leave the civil service.</p><p>The marriage bar had been abolished 24 years earlier.</p></div></div></div>
+</section>
+
+<article class="col" id="start">
+<p class="terms" style="font-size:15px"><b>About this story.</b> Hilary Anderson's story is told by her daughter, Helen, in <a href="https://100years100women.blog.gov.uk/2018/03/20/helen-anderson-the-herstory-of-one-civil-servant/">a post on the Civil Service's "100 years, 100 women" blog</a> (2018). Kate, later in the story, is not a real person: her career is built from the official statistics so you can follow the numbers. Everyone else named is real, and every figure is real.</p>
+
+<h2>Hilary</h2>
+<p>Hilary Anderson joined the civil service in 1963, straight from school. She moved into a small flat in South Kensington with two other young women and went to work in the Home Office's immigration service. Helen writes that her mother was proud of "the UK government's actions to repatriate Ugandan Asians from President Idi Amin's awful regime."</p>
+<p>In 1970 she got married. By then the rule that had once forced women to resign when they married was long gone: on Tuesday 15 October 1946 the Chancellor of the Exchequer had told the House of Commons that the marriage bar in the home civil service was abolished, with effect that day. But a woman who resigned on marriage could still collect a gratuity for going, and would until 1972. Hilary was offered £50 as a marriage bonus, on condition that she left.</p>
+<p>She applied for promotion instead. The promotion board, Helen writes, "looked on her as an individual, recognised her ability and promoted her." She had sidestepped the push to leave and won a pay rise.</p>
+<p>Three years later, pregnant with her son, she did leave, giving up her central London job to bring up her children and work nearer home. She was away for 17 years. Helen remembers going with her, aged 17, to a return-to-work interview at one of the old Horseferry Road offices. Hilary went back to the civil service, finished a degree at 55 and, after she retired, became treasurer of the Home Office Retired and Reunited Staff Association.</p>
+<figure class="chart" style="margin-top:8px"><img src="img/archive-1919-800.jpg" width="800" height="614" loading="lazy" alt="Five women in uniform working at a desk covered in paperwork, around 1919"><figcaption class="foot">Women of Queen Mary's Army Auxiliary Corps at work in an army permit office in Cologne, about 1919. Photo: Ernest Brooks, Imperial War Museum (Q 3699), public domain.</figcaption></figure>
+<p>The rules had been changing for a generation. The women who stayed after 1946 were still paid on lower scales than men doing the same grade of work. In January 1955 the government agreed to close the difference in seven yearly steps. On 1 January 1961 equal pay in the civil service was complete.</p>
+<p>The same year the steps began, Evelyn Sharp became permanent secretary at the Ministry of Housing and Local Government, the first woman to run a government department. For a long time she had very little company. It took 62 years for Whitehall to appoint its 35th woman permanent secretary.</p>
+<p>Equal pay settled one question: whether a woman would be paid the rate for the job. Hilary's career shows the question it left open, and it is the one this story is about. Which job does she get, and how long does she stay on the ladder?</p>
+
+<h2>Kate</h2>
+<p>Now let's imagine a woman joining the senior grades nearly half a century after Hilary's wedding. We'll call her Kate. She is not a real person, but every number around her is.</p>
+<p>It was a Tuesday, 2 April 2019, when Kate badged through the security gate at the Department for Work and Pensions as a newly promoted Grade 7.</p>
+<p>She had climbed fast. Behind her were three rungs of the civil service ladder, and on each one most of her colleagues had been women. The bottom two rungs are where the civil service meets the public: the people who answer the phones at HM Revenue and Customs, work the counters at Jobcentres and process passports. Nearly half of the civil service's 557,825 staff work there today. In 2019, 57% of its administrative staff were women.</p>
+<p>At Grade 7 the room looked different. Women were 46.9% of Kate's grade. Above her, in the senior civil service, the deputy directors, directors and permanent secretaries who run the departments, they were 44.7%.</p>
+<p>And the pay? The typical woman at Kate's grade earned £54,730 a year. The typical man earned £55,620. A gap of 1.6%, about £17 a week. Across the whole civil service, though, the typical woman earned 11.1% less than the typical man.</p>
+<p class="pull">How could the gap be so small on Kate's rung, and so large across the service?</p>
+
+<aside class="terms"><b>The ladder in this story.</b> The civil service sorts staff into five broad grades. From the bottom: <i>administrative staff</i> (administrative assistants and officers), <i>team leaders</i> (executive officers), <i>middle managers</i> (higher and senior executive officers), <i>senior managers</i> (Grades 6 and 7) and the <i>senior civil service</i> (deputy directors and above). <i>Pay gap</i>: how much less the typical (median) woman earns in annual salary than the typical man, as a share of his pay. Part-time salaries are counted at their full-time rate.</aside>
+
+<h2>The ladder</h2>
+<p>The answer is in the shape of the ladder. Scroll to watch it change over the seven years of Kate's climb.</p>
+
+<section class="scrolly" id="ladder">
+  <div class="pin">
+    <h2 style="font-size:22px;margin:0 0 4px">Each year, women's share of the top rungs grew</h2>
+    <p class="subt">Share of each grade who are women (plum) and men (grey), at 31 March. The axis runs from 0% to 100%</p>
+    <svg id="svgL" viewBox="0 0 680 400" role="img" aria-label="Bars for five civil service grades showing the share of women in each from 2019 to 2026. The senior civil service rises from 44.7% to 49.8% women; administrative staff fall from 57.2% to 54.9%."></svg>
+    <p class="ladder-cap" id="capL"></p>
+    <p class="foot">Source: Cabinet Office, Civil Service Statistics 2019 to 2026, table 1 (headcount). Pay gap: table 7, median annual salary. Analysis: The Coffeehouse Lab.</p>
+  </div>
+</section>
+
+<h2>Same rung, same pay</h2>
+<p>Civil service pay is set rung by rung. A team leader at a Jobcentre is paid from the same band whether that person is a man or a woman, and in 2026 the typical man and the typical woman at that grade earned exactly the same, £32,140.</p>
+<p>So when more women stand on the lower rungs, the typical woman's salary is lower, even if every rung pays the two the same. That was the gap Kate could see from her desk in 2019. It was not on her rung. It was in the stairwell.</p>
+<p>Over the next seven years, as more women moved up, the gap across the whole civil service almost halved. Inside each grade it stayed small throughout, never above 5.4% in any year.</p>
+<figure class="chart"><img src="img/T1-gap-lines.png" loading="lazy" alt="Line chart: the overall median pay gap fell from 11.1% in 2019 to 5.7% in 2026, while the gap inside each grade stayed between 0% and 5.4%."></figure>
+<p>The ladder evened out from the bottom too. Women's share of administrative staff fell from 57.2% to 54.9%.</p>
+<figure class="chart"><img src="img/T2-dumbbells.png" loading="lazy" alt="Dumbbell chart of women's share in each grade in 2019 and 2026."></figure>
+
+<h2>The top floor</h2>
+<p>On Tuesday 31 March 2026, the day the civil service counts its staff each year, Kate was a deputy director, newly promoted into the senior civil service.</p>
+<p>That day the senior civil service counted about 3,865 women and 3,890 men. Roughly 25 people stood between them and an exact half. When Kate arrived as a Grade 7 in 2019, the gap had been about 630.</p>
+<p>By then there was a woman at the very top, too. On 19 February 2026, Dame Antonia Romeo became Cabinet Secretary and Head of the Civil Service, the first woman to hold the job in its more than 100-year history. In 2017 she had become only the 35th woman ever made a permanent secretary, the official who runs a government department. By 2026 that total had reached 61.</p>
+<p>Kate's new salary would sit near the typical woman's at her level, £94,360. The typical man earned £96,940. A gap of 2.7%, the largest of any grade in 2026, and half what it had been at the top in 2019.</p>
+<p>Look at pay bands rather than grades and the slope is plain. Of civil servants earning under £30,000, 63% are women. Of the 4,000 earning more than £100,000, 1,780 are women: 45%.</p>
+<figure class="chart"><img src="img/C-pay-line-final.png" loading="lazy" alt="Line chart: share of women in each salary band, from 63% under £30k to 45% over £100k."></figure>
+
+<h2>Promoted, not hired</h2>
+<p>How did the top floor fill? The statistics don't count promotions, but they do count who joins the civil service from outside and who leaves it. In the year to March 2026, women were 47% of the people hired into the senior civil service from outside, and 48% of those who left it.</p>
+<p>Outside hiring pulled the share of women down a little, and leavers nudged it up a little. Neither explains much. Yet over the year the senior civil service gained about 40 women and lost about 60 men. The rest must have come from inside. On our estimate, moves up from the grades below brought in roughly 260 women and 170 men, after allowing for hires and leavers. That is about three in five, drawn from the rungs where women are already the majority.</p>
+
+<section class="photo-scene top" id="departments" style="margin-block:56px">
+  <div class="bg"><img src="img/office-2400.jpg" srcset="img/office-900.jpg 900w, img/office-2400.jpg 2400w" sizes="100vw" loading="lazy" alt="People working at computer screens in an open-plan office at night"><p class="credit">An open-plan office (not a government building). Photo: Israel Andrade on Unsplash</p></div>
+  <div class="beat short"><div><span class="lbl tag">Inside the departments</span><p class="big">39 employers</p></div></div>
+  <div class="beat"><div class="card-text"><div><p>The civil service is not one workplace. It is dozens of departments, each with its own ladder, and they look very different.</p></div></div></div>
+</section>
+
+<h2>Not every ladder</h2>
+<p>Had Kate joined a different department, her climb might have looked very different. At the Ministry of Defence, women are 42% of staff, the lowest share of any department. At Ofsted, the schools inspectorate, they are 70%.</p>
+<figure class="chart"><img src="img/B2-final.png" loading="lazy" alt="Bubble chart of 39 departments sized by staff and placed by share of women."></figure>
+<p>Ofsted shows how sharply a ladder can narrow. Three in four of its middle managers are women. In its senior civil service, about 15 of 35 are. With numbers that small, one appointment changes the share, so it is a snapshot, not a verdict.</p>
+<p>Kate's own department runs the other way. At the Department for Work and Pensions the senior civil service is 56% women, more than among the senior managers one rung below (49%).</p>
+<figure class="chart"><img src="img/A1c-final.png" loading="lazy" alt="Tile grid: share of women at each of five grades in 23 departments."></figure>
+
+<h2>Unhistoric acts</h2>
+<p>Hilary never ran a department. She turned down £50 to go quietly, sat in front of a promotion board that judged her on her work, and, 17 years after she left, walked back into a London office for an interview with her teenage daughter beside her.</p>
+<p>Kate's climb is quieter still: an application, an interview, a board, another rung. Nothing written down pushes her out. How far she goes now depends on who is promoted, who is hired in from outside, and who stays.</p>
+<p>Helen ended her post about her mother with a line from George Eliot's <i>Middlemarch</i>: "the growing good of the world is partly dependent on unhistoric acts."</p>
+<p>That is how this gap has been closing. Not with one law or one famous appointment, but in thousands of interview rooms and promotion boards, each decision forgotten by the following week, which together have carried women to the edge of half the top floor.</p>
+
+<h2>What this means</h2>
+<ul>
+<li><b>Equal pay has largely done its job inside the grades.</b> What remains of the civil service pay gap is mostly about who reaches the senior grades, not how each grade is paid. Fixes aimed at pay scales alone will do little.</li>
+<li><b>Promotion is where policy matters.</b> Progress at the top has come mostly from people moving up from within, not from outside hiring. Whether it continues depends on promotion boards in the grades just below the top, where women are now the majority.</li>
+<li><b>Publish the gap by grade, and the promotions.</b> A single headline gap mixes two problems: unequal pay for the same work, and unequal climbs. Reporting within-grade gaps beside the headline, and promotions by sex and grade, would show which one a department has.</li>
+<li><b>Look department by department.</b> The whole-service figure hides ladders that narrow sharply, and a few where the top has more women than the middle.</li>
+<li><b>What the data can't show:</b> why women's share rose. Promotions are estimated here from headcounts, hires and leavers, which also move with internal transfers and regrading, and all counts are rounded to the nearest 5. The tables count heads, not hours: in 2026, 84,645 women and 24,170 men worked part-time. The 2026 tables are also the first to list staff whose sex is unreported (655 people).</li>
+</ul>
+<p class="foot">Hilary Anderson's story: Helen Anderson, <a href="https://100years100women.blog.gov.uk/2018/03/20/helen-anderson-the-herstory-of-one-civil-servant/">"Helen Anderson: the herstory of one civil servant"</a>, 100 years, 100 women blog, 20 March 2018 (Open Government Licence). Kate is a composite character; her career is invented to illustrate the statistics. The pay gap here is the difference in median annual salary, with part-time pay counted at its full-time rate (Civil Service Statistics table 7). The official gender pay gap, measured on hourly pay (Table C), was also 5.7% in 2026 but differs in earlier years; the two are not mixed. Headcounts are rounded by the Cabinet Office to the nearest 10 (2019 to 2022) or 5 (2023 onwards).</p>
+<section class="back" id="sources">
+  <div>
+    <h3>Sources</h3>
+    <ul>
+      <li>Cabinet Office, Civil Service Statistics 2019 to 2026 (accredited official statistics, Open Government Licence): tables 1, 6, 7, 9, 22 and 26.</li>
+      <li>Hilary Anderson's story: Helen Anderson, <a href="https://100years100women.blog.gov.uk/2018/03/20/helen-anderson-the-herstory-of-one-civil-servant/">"Helen Anderson: the herstory of one civil servant"</a>, Civil Service "100 years, 100 women" blog, 20 March 2018 (Open Government Licence).</li>
+      <li>Hansard: House of Commons, 15 October 1946 (marriage bar) and 25 January 1955 (equal pay); written answer, 22 December 1997 (marriage gratuities).</li>
+      <li>The National Archives blog, "A perfect nuisance: the history of women in the civil service", 2015. Dame Antonia Romeo, "From 35 to 61: a story of progress", Civil Service blog, 8 March 2026. GOV.UK, appointment of the Cabinet Secretary, 19 February 2026.</li>
+    </ul>
+  </div>
+  <div>
+    <h3>Photos</h3>
+    <ul>
+      <li>Westminster: Alex Lion on Unsplash.</li>
+      <li>Office at night: Israel Andrade on Unsplash.</li>
+      <li>Permit office, Cologne, about 1919: Ernest Brooks, Imperial War Museum (Q 3699), public domain, via Wikimedia Commons.</li>
+    </ul>
+    <p style="margin-top:6px">Charts made for The Coffeehouse Lab.</p>
+  </div>
+  <div id="data">
+    <a class="card" href="data.html"><i aria-hidden="true"></i><span><small>The data</small><strong>Download the civil service figures and see how we checked them</strong></span></a>
+  </div>
+</section>
+</article>
+
+</main>
+
+<footer class="sitefoot"><span>The Coffeehouse Lab · Politics, policy and the data</span><span>Independent and self-funded. Photos and sources credited above.</span><nav aria-label="Footer" class="footnav"><a href="/">Front page</a> · <a href="/#stories">The stories</a> · <a href="/data/">The data</a> · <a href="/corrections/">Corrections</a></nav></footer>
+
+<script>
+(function(){
+var NS='http://www.w3.org/2000/svg';
+function el(t,a,p,x){var e=document.createElementNS(NS,t);for(var k in a)e.setAttribute(k,a[k]);if(x!=null)e.textContent=x;if(p)p.appendChild(e);return e;}
+var Y=[2019,2020,2021,2022,2023,2024,2025,2026];
+var D={"SCS":[44.72,45.65,46.78,47.23,47.9,48.24,49.2,49.84],"G6/7":[46.89,47.57,48.37,48.86,49.47,49.79,50.2,50.58],"SEO/HEO":[50.03,50.24,51.13,51.48,52.14,52.46,52.89,53.23],"EO":[56.15,56.25,56.99,57.04,56.87,56.49,56.33,56.09],"AA/AO":[57.24,56.81,56.41,56.53,55.92,55.37,55.06,54.9]};
+var GAP=[11.1,12.0,11.6,10.5,9.1,7.5,7.1,5.7];
+var ROWS=[["SCS","Senior civil service"],["G6/7","Senior managers"],["SEO/HEO","Middle managers"],["EO","Team leaders"],["AA/AO","Administrative staff"]];
+var svg=document.getElementById('svgL'),cap=document.getElementById('capL'),box=document.getElementById('ladder');
+var bars,yrT,gapT,W,cur=-1;
+function build(){while(svg.firstChild)svg.removeChild(svg.firstChild);cur=-1;
+ var narrow=svg.getBoundingClientRect().width<520,VW=narrow?400:680,x0=narrow?118:170;W=VW-x0-(narrow?6:40);
+ var top=78,rh=narrow?62:60,bh=34;svg.setAttribute('viewBox','0 0 '+VW+' 400');
+ yrT=el('text',{x:x0+W,y:44,'text-anchor':'end',class:'yr'},svg,'2019');
+ gapT=el('text',{x:0,y:44,class:'gapn'},svg,'');
+ el('text',{x:x0,y:70,class:'ax'},svg,'0%');el('text',{x:x0+W,y:70,class:'ax','text-anchor':'end'},svg,'100%');
+ bars=ROWS.map(function(r,i){var y=top+i*rh;
+  el('text',{x:x0-10,y:y+bh/2+5,'text-anchor':'end',class:'lab'},svg,narrow?r[1].replace('Senior civil service','Senior civil serv.').replace('Administrative staff','Admin staff'):r[1]);
+  el('rect',{x:x0,y:y,width:W,height:bh,fill:'var(--ctx-soft)'},svg);
+  var w=el('rect',{x:x0,y:y,width:0,height:bh,fill:'var(--plum)',style:'transition:width .6s cubic-bezier(.2,.7,.2,1)'},svg);
+  var t=el('text',{x:x0+8,y:y+bh/2+5,class:'lab',style:'fill:#fff;font-weight:600'},svg,'');
+  return [w,t,r[0]];});
+ el('line',{x1:x0+W/2,x2:x0+W/2,y1:top-6,y2:top+4*rh+bh+6,stroke:'var(--paper)','stroke-width':2,'stroke-dasharray':'3 3'},svg);
+ el('text',{x:x0+W/2,y:top+4*rh+bh+22,'text-anchor':'middle',class:'ax'},svg,'half');}
+var CAPS=[[0,'2019, the year Kate arrives as a Grade 7. Women are 54% of the civil service, and 57% of administrative staff. In the senior civil service they hold 44.7% of posts. The typical woman earns 11.1% less than the typical man.'],
+[0.3,'Year by year, the top rungs fill with more women. Kate\u2019s grade, senior managers, passes half in 2025.'],
+[0.62,'Meanwhile the bottom rung moves the other way, and women’s share of administrative staff slips.'],
+[0.9,'2026, the year Kate reaches the top floor. The senior civil service is 49.8% women, 25 people short of half. The pay gap has almost halved, to 5.7%.']];
+function draw(p){p=Math.max(0,Math.min(1,p));var i=Math.min(7,Math.floor(p*8));
+ if(i!==cur){cur=i;bars.forEach(function(b){var v=D[b[2]][i];b[0].setAttribute('width',(W*v/100).toFixed(1));b[1].textContent=v.toFixed(1)+'%';});
+  yrT.textContent=Y[i];gapT.textContent='Pay gap '+GAP[i].toFixed(1)+'%';}
+ var c=CAPS[0][1];CAPS.forEach(function(k){if(p>=k[0])c=k[1];});if(cap.textContent!==c)cap.textContent=c;}
+build();
+var reduce=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches,tk=false;
+function up(){if(reduce){draw(1);return;}var r=box.getBoundingClientRect(),span=r.height-innerHeight*0.9;draw(span>0?-r.top/span:1);tk=false;}
+addEventListener('scroll',function(){if(!tk){tk=true;requestAnimationFrame(up);}},{passive:true});addEventListener('resize',function(){build();up();});up();
+})();
+</script>
+<script>
+(function(){if(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+var sc=[].slice.call(document.querySelectorAll('.photo-scene'));var tk=false;
+function up(){var vh=innerHeight;sc.forEach(function(s){
+ s.querySelectorAll('.beat').forEach(function(b){var br=b.getBoundingClientRect();var c=(br.top+br.height/2)/vh;var o=Math.max(0,Math.min(1,1.6-Math.abs(c-0.55)*2.2));b.firstElementChild.style.opacity=o.toFixed(3);});});tk=false;}
+addEventListener('scroll',function(){if(!tk){tk=true;requestAnimationFrame(up);}},{passive:true});addEventListener('resize',up);up();})();
+</script>
+<script>
+/* Reading bar: a plum progress line */
+(function () {
+  var fill = document.querySelector('.bar .fill'), ticking = false;
+  function update() { ticking = false; var doc = document.documentElement, max = doc.scrollHeight - innerHeight; var p = max > 0 ? Math.min(1, Math.max(0, scrollY / max)) : 0; if (fill) fill.style.width = (p * 100) + '%'; }
+  addEventListener('scroll', function () { if (!ticking) { ticking = true; requestAnimationFrame(update); } }, { passive: true });
+  addEventListener('resize', update); update();
+})();
+</script>
+<!-- Cloudflare Web Analytics (cookie-free) -->
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "19a020af926b45bdb404d85cb39d16be"}'></script>
+</body>
+</html>
